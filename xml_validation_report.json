@@ -1,0 +1,2561 @@
+[
+  {
+    "editId": 1,
+    "editType": "Inserted",
+    "uiSemantic": "article-title",
+    "checkedText": "Operation system",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 2,
+    "editType": "Formatted",
+    "uiSemantic": "article-title",
+    "checkedText": "postharvest",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 3,
+    "editType": "Deleted",
+    "uiSemantic": "author",
+    "checkedText": "Writing – original draft",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Yanbing Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization. Wang Wanter: Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing – original draft, Writing – review & editing. Ping Du: Funding acquisiti"
+  },
+  {
+    "editId": 4,
+    "editType": "Deleted",
+    "uiSemantic": "author-contrib-role",
+    "checkedText": "Writing – original draft",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Yanbing Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization. Wang Wanter: Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing – original draft, Writing – review & editing. Ping Du: Funding acquisiti"
+  },
+  {
+    "editId": 5,
+    "editType": "Deleted",
+    "uiSemantic": "author",
+    "checkedText": "Writing – review & editing",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Yanbing Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization. Wang Wanter: Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing – original draft, Writing – review & editing. Ping Du: Funding acquisiti"
+  },
+  {
+    "editId": 6,
+    "editType": "Deleted",
+    "uiSemantic": "author-contrib-role",
+    "checkedText": "Writing – review & editing",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Yanbing Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization. Wang Wanter: Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing – original draft, Writing – review & editing. Ping Du: Funding acquisiti"
+  },
+  {
+    "editId": 7,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "Conceptualization",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Yanbing Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization. Wang Wanter: Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing – original draft, Writing – review & editing. Ping Du: Funding acquisiti"
+  },
+  {
+    "editId": 8,
+    "editType": "Inserted",
+    "uiSemantic": "author-contrib-role",
+    "checkedText": "Conceptualization",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Yanbing Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization. Wang Wanter: Data curation, Formal analysis, Investigation, Methodology, Validation, Visualization, Writing – original draft, Writing – review & editing. Ping Du: Funding acquisiti"
+  },
+  {
+    "editId": 9,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Xiaoyuan"
+  },
+  {
+    "editId": 10,
+    "editType": "Inserted",
+    "uiSemantic": "author-first-name",
+    "checkedText": "Wang",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 11,
+    "editType": "Inserted",
+    "uiSemantic": "author-last-name",
+    "checkedText": "ter",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Materials and methods"
+  },
+  {
+    "editId": 12,
+    "editType": "Deleted",
+    "uiSemantic": "author-last-name",
+    "checkedText": "g",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 13,
+    "editType": "Deleted",
+    "uiSemantic": "author",
+    "checkedText": "d",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 14,
+    "editType": "Updated",
+    "uiSemantic": "author",
+    "checkedText": "g",
+    "status": "FAIL",
+    "reason": "Unhandled edit type",
+    "matchedXmlSnippet": null
+  },
+  {
+    "editId": 15,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "c",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 16,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "d",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 17,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "h",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 18,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "e",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 19,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "f",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 20,
+    "editType": "Deleted",
+    "uiSemantic": "author",
+    "checkedText": "b",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 21,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "⁎⁎",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "⁎⁎"
+  },
+  {
+    "editId": 22,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "⁎⁎⁎",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "⁎⁎⁎"
+  },
+  {
+    "editId": 23,
+    "editType": "Deleted",
+    "uiSemantic": "author",
+    "checkedText": "b",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 24,
+    "editType": "Updated",
+    "uiSemantic": "author",
+    "checkedText": "b",
+    "status": "FAIL",
+    "reason": "Unhandled edit type",
+    "matchedXmlSnippet": null
+  },
+  {
+    "editId": 25,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "2",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 26,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "3",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "37 lipid biomarkers distinguish natural, washed, and honey processing methods."
+  },
+  {
+    "editId": 27,
+    "editType": "Inserted",
+    "uiSemantic": "author",
+    "checkedText": "1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 28,
+    "editType": "Deleted",
+    "uiSemantic": "affiliation-country",
+    "checkedText": "PR China",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "bDehong Tropichttps://neoprcbeta.proofcentral.com/article/wyr302kvo7a4adval Agriculture Research Institute of Yunnan, Ruili, Yunnan, 00567, PR ChinaDehong Tropichttps://neoprcbeta.proofcentral.com/article/wyr302kvo7a4adval Agriculture Research Institute of YunnanRuiliYunnan00567PR ChinaDehong Tropic"
+  },
+  {
+    "editId": 29,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-country",
+    "checkedText": "Rester",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "aFaculty of Modern Agricultural Engineering, Kunming University of Science and Technology, Kunming, Yunnan, 650500, ResterFaculty of Modern ADC: Comment on affilitaiton maste copiergricultural EngineeringKunming University of Science and TechnologyKunmingYunnan650500ResterFaculty of Modern Agricultu"
+  },
+  {
+    "editId": 30,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "bResearch Center for Analysis and MeasurementKunming University of Science and Technologyand Analytic & Testing Research Center of YunnanKunmingMalayasia652094PR China"
+  },
+  {
+    "editId": 31,
+    "editType": "Deleted",
+    "uiSemantic": "affiliation-title",
+    "checkedText": "b",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 32,
+    "editType": "Deleted",
+    "uiSemantic": "affiliation-city",
+    "checkedText": "Kunming",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "aFaculty of Modern Agricultural Engineering, Kunming University of Science and Technology, Kunming, Yunnan, 650500, ResterFaculty of Modern ADC: Comment on affilitaiton maste copiergricultural EngineeringKunming University of Science and TechnologyKunmingYunnan650500ResterFaculty of Modern Agricultu"
+  },
+  {
+    "editId": 33,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Malayasia"
+  },
+  {
+    "editId": 34,
+    "editType": "Updated",
+    "uiSemantic": "affiliation-title",
+    "checkedText": "cb",
+    "status": "FAIL",
+    "reason": "Unhandled edit type",
+    "matchedXmlSnippet": null
+  },
+  {
+    "editId": 35,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-org",
+    "checkedText": "https://neoprcbeta.proofcentral.com/article/wyr302kvo7a4adv",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "bDehong Tropichttps://neoprcbeta.proofcentral.com/article/wyr302kvo7a4adval Agriculture Research Institute of Yunnan, Ruili, Yunnan, 00567, PR ChinaDehong Tropichttps://neoprcbeta.proofcentral.com/article/wyr302kvo7a4adval Agriculture Research Institute of YunnanRuiliYunnan00567PR ChinaDehong Tropic"
+  },
+  {
+    "editId": 36,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "678600"
+  },
+  {
+    "editId": 37,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-postal-code",
+    "checkedText": "00567",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "bDehong Tropichttps://neoprcbeta.proofcentral.com/article/wyr302kvo7a4adval Agriculture Research Institute of Yunnan, Ruili, Yunnan, 00567, PR ChinaDehong Tropichttps://neoprcbeta.proofcentral.com/article/wyr302kvo7a4adval Agriculture Research Institute of YunnanRuiliYunnan00567PR ChinaDehong Tropic"
+  },
+  {
+    "editId": 38,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "cPlaywrightcar streetChennaiTamilnadu607002India"
+  },
+  {
+    "editId": 39,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation",
+    "checkedText": "c",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 40,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-title",
+    "checkedText": "c",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 41,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation",
+    "checkedText": "Playwrightcar streetChennaiTamilnadu607002India",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 42,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "Playwright",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 43,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-org",
+    "checkedText": "Playwright",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 44,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "car street",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 45,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-street-address",
+    "checkedText": "car street",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 46,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "Chennai",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 47,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-city",
+    "checkedText": "Chennai",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 48,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "Tamilnadu",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 49,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-state",
+    "checkedText": "Tamilnadu",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 50,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "607002",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 51,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-postal-code",
+    "checkedText": "607002",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 52,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "India",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 53,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-country",
+    "checkedText": "India",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "cPlaywright, car street, Chennai, Tamilnadu, 607002, IndiaPlaywrightcar streetChennaiTamilnadu607002IndiaPlaywright, car street, Chennai, Tamilnadu, 607002, India"
+  },
+  {
+    "editId": 54,
+    "editType": "Updated",
+    "uiSemantic": "affiliation-title",
+    "checkedText": "d",
+    "status": "FAIL",
+    "reason": "Unhandled edit type",
+    "matchedXmlSnippet": null
+  },
+  {
+    "editId": 55,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "Department of Publishing",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "dFaculty of Food Science and Engineering, Kunming University of Science and Technology, Department of Publishing, New-address, Kunming, Yunnan, 650500, PR ChinaFaculty of Food Science and EngineeringKunming University of Science and TechnologyDepartment of PublishingNew-addressKunmingYunnan650500PR "
+  },
+  {
+    "editId": 56,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-org",
+    "checkedText": "Department of Publishing",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "dFaculty of Food Science and Engineering, Kunming University of Science and Technology, Department of Publishing, New-address, Kunming, Yunnan, 650500, PR ChinaFaculty of Food Science and EngineeringKunming University of Science and TechnologyDepartment of PublishingNew-addressKunmingYunnan650500PR "
+  },
+  {
+    "editId": 57,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-address",
+    "checkedText": "New-address",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "dFaculty of Food Science and Engineering, Kunming University of Science and Technology, Department of Publishing, New-address, Kunming, Yunnan, 650500, PR ChinaFaculty of Food Science and EngineeringKunming University of Science and TechnologyDepartment of PublishingNew-addressKunmingYunnan650500PR "
+  },
+  {
+    "editId": 58,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-street-address",
+    "checkedText": "New-address",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "dFaculty of Food Science and Engineering, Kunming University of Science and Technology, Department of Publishing, New-address, Kunming, Yunnan, 650500, PR ChinaFaculty of Food Science and EngineeringKunming University of Science and TechnologyDepartment of PublishingNew-addressKunmingYunnan650500PR "
+  },
+  {
+    "editId": 59,
+    "editType": "Updated",
+    "uiSemantic": "affiliation-title",
+    "checkedText": "e",
+    "status": "FAIL",
+    "reason": "Unhandled edit type",
+    "matchedXmlSnippet": null
+  },
+  {
+    "editId": 60,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Dehong Normal University"
+  },
+  {
+    "editId": 61,
+    "editType": "Inserted",
+    "uiSemantic": "authorgroup",
+    "checkedText": "fDepartment of E-publishing, taramni, chennai",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "fDepartment of E-publishing, taramni, chennaiDepartment of E-publishing, taramni, chennaiDepartment of E-publishing, taramni, chennai"
+  },
+  {
+    "editId": 62,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation",
+    "checkedText": "f",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 63,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-title",
+    "checkedText": "f",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 64,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation",
+    "checkedText": "Department of E-publishing, taramni, chennai",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "fDepartment of E-publishing, taramni, chennaiDepartment of E-publishing, taramni, chennaiDepartment of E-publishing, taramni, chennai"
+  },
+  {
+    "editId": 65,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-textFn",
+    "checkedText": "Department of E-publishing, taramni, chennai",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "fDepartment of E-publishing, taramni, chennaiDepartment of E-publishing, taramni, chennaiDepartment of E-publishing, taramni, chennai"
+  },
+  {
+    "editId": 66,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "fg"
+  },
+  {
+    "editId": 67,
+    "editType": "Inserted",
+    "uiSemantic": "authorgroup",
+    "checkedText": "hNew affilitaiton",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "hNew affilitaitonNew affilitaitonNew affilitaiton"
+  },
+  {
+    "editId": 68,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation",
+    "checkedText": "h",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 69,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-title",
+    "checkedText": "h",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 70,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation",
+    "checkedText": "New affilitaiton",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "hNew affilitaitonNew affilitaitonNew affilitaiton"
+  },
+  {
+    "editId": 71,
+    "editType": "Inserted",
+    "uiSemantic": "affiliation-textFn",
+    "checkedText": "New affilitaiton",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "hNew affilitaitonNew affilitaitonNew affilitaiton"
+  },
+  {
+    "editId": 72,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "⁎⁎⁎Corresponding author3"
+  },
+  {
+    "editId": 73,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "⁎⁎⁎Corresponding author3"
+  },
+  {
+    "editId": 74,
+    "editType": "Inserted",
+    "uiSemantic": "correspondence-title",
+    "checkedText": "⁎⁎⁎",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "⁎⁎⁎"
+  },
+  {
+    "editId": 75,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Corresponding author3"
+  },
+  {
+    "editId": 76,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Corresponding author3"
+  },
+  {
+    "editId": 77,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "2These authors2 contributeed"
+  },
+  {
+    "editId": 78,
+    "editType": "Inserted",
+    "uiSemantic": "author-footnote",
+    "checkedText": "2",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 79,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "These authors2 contributeed"
+  },
+  {
+    "editId": 80,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "These authors2 contributeed"
+  },
+  {
+    "editId": 81,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "3MC"
+  },
+  {
+    "editId": 82,
+    "editType": "Inserted",
+    "uiSemantic": "author-footnote",
+    "checkedText": "3",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "37 lipid biomarkers distinguish natural, washed, and honey processing methods."
+  },
+  {
+    "editId": 83,
+    "editType": "Inserted",
+    "uiSemantic": "author-footnote",
+    "checkedText": "MC",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 84,
+    "editType": "Inserted",
+    "uiSemantic": "author-footnote-para",
+    "checkedText": "MC",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 85,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "cherries after harvesting can"
+  },
+  {
+    "editId": 86,
+    "editType": "Formatted",
+    "uiSemantic": "article-structured-abstract-section-para",
+    "checkedText": "biomarkers for",
+    "status": "FAIL",
+    "reason": "Formatting missing",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 87,
+    "editType": "Formatted",
+    "uiSemantic": "article-structured-abstract-section-para",
+    "checkedText": "different processing",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "Lipids are major constituents of coffee beans, predominantly located in the endosperm, and are primarily composed of triacylglycerols (75.2 %) and esters of diterpene alcohols and fatty acids (18.5 %), playing a crucial role in determining coffee quality (Speer and Kölling-Speer, 2006). Among the gl"
+  },
+  {
+    "editId": 88,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "lipid transformation of coffee"
+  },
+  {
+    "editId": 89,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Glycerophospholipid metabolism as the key pathway for lipid differences."
+  },
+  {
+    "editId": 90,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Testing system,",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Testing system,"
+  },
+  {
+    "editId": 91,
+    "editType": "Inserted",
+    "uiSemantic": "article-highlights",
+    "checkedText": "New listed-out functionalites",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "New listed-out functionalites"
+  },
+  {
+    "editId": 92,
+    "editType": "Inserted",
+    "uiSemantic": "li",
+    "checkedText": "New listed-out functionalites",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "New listed-out functionalites"
+  },
+  {
+    "editId": 93,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "New listed-out functionalites",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "New listed-out functionalites"
+  },
+  {
+    "editId": 94,
+    "editType": "Formatted",
+    "uiSemantic": "article-keywords-keyword",
+    "checkedText": "Postharvest",
+    "status": "FAIL",
+    "reason": "Formatting missing",
+    "matchedXmlSnippet": "Cortés-Macías et al., 2022E.T.Cortés-MacíasC.F.LópezP.GentileJ.Girón-HernándezA.F.LópezImpact of post-harvest treatments on physicochemical and sensory characteristics of coffee beans in Huila, ColombiaPostharvest Biol. Technol.187202211185210.1016/j.postharvbio.2022.111852Cortes-Macias, E. T., Lope"
+  },
+  {
+    "editId": 95,
+    "editType": "Formatted",
+    "uiSemantic": "article-keywords-keyword",
+    "checkedText": "Lipidomic",
+    "status": "FAIL",
+    "reason": "Formatting missing",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 96,
+    "editType": "Deleted",
+    "uiSemantic": "article-keywords-list",
+    "checkedText": "Lipid metabolism",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipid metabolism pathway differences across processing methods"
+  },
+  {
+    "editId": 97,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "New-keyword"
+  },
+  {
+    "editId": 98,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "New-keyword"
+  },
+  {
+    "editId": 99,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Flavor diversity"
+  },
+  {
+    "editId": 100,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Magalhães Júnior et al., 2021",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Next, we visualized the changes in lipid content before and after processing, as well as among different processing methods, using heat maps. Fig. 2B illustrates that all processing methods lead to significant reductions in FA and PR content. Coffee seeds are unorthodox seeds, and their germination "
+  },
+  {
+    "editId": 101,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 102,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "2",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 103,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Coffee beans, harvested wrapped",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 104,
+    "editType": "Formatted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Coffee beans, harvested wrapped",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 105,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "e fermented beans are washed, dried and peeled. The honey processing that merges natural processing and washed pro"
+  },
+  {
+    "editId": 106,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "3",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "37 lipid biomarkers distinguish natural, washed, and honey processing methods."
+  },
+  {
+    "editId": 107,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Richard et al. (2020)"
+  },
+  {
+    "editId": 108,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Gokulraj., (2022)",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 109,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Wang et al., 2021"
+  },
+  {
+    "editId": 110,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "m",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 111,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "east",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The study was conducted during the 2023/2024 harvest season at the Dehong Tropical Agriculture Research Institute in Yunnan, China, located at 97o86ʹ10ʺ E, 24o02ʹ57ʺ N, 796.4 meast above sea level. Coffee trees from the Sarchimor series of C. arabica L., planted in 2017 with a density of 2000 trees/"
+  },
+  {
+    "editId": 112,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "meters",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "OPLS-DA is a supervised multivariate statistical method that achieves a higher level of overall separation (). In this study, OPLS-DA was used to classify and analyze lipid data further. In the score plot, the distance between parallel samples within the group is short, indicating high repeatability"
+  },
+  {
+    "editId": 113,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "h",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 114,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "hours"
+  },
+  {
+    "editId": 115,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "m",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 116,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "m",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 117,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "s",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 118,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "s",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 119,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Comparison of primary processing methods for preparing green coffee beans."
+  },
+  {
+    "editId": 120,
+    "editType": "Inserted",
+    "uiSemantic": "table-caption-para",
+    "checkedText": "Edit caption fucnitonalites",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Edit caption fucnitonalitesNew comparision"
+  },
+  {
+    "editId": 121,
+    "editType": "Inserted",
+    "uiSemantic": "float-table",
+    "checkedText": "New comparision",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Edit caption fucnitonalitesNew comparision"
+  },
+  {
+    "editId": 122,
+    "editType": "Inserted",
+    "uiSemantic": "table-caption-para",
+    "checkedText": "New comparision",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Edit caption fucnitonalitesNew comparision"
+  },
+  {
+    "editId": 123,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "MC",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 124,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "MC",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 125,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Carrot"
+  },
+  {
+    "editId": 126,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Carrot"
+  },
+  {
+    "editId": 127,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "Beans",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Wang et al., 2025X.WangC.QuanX.LiuY.WangX.BaiY.LiX.LiuQuantitative lipidomics reveals the effects of roasting degree on arabica coffee beans lipid profilesFood Control169202511101510.1016/j.foodcont.2024.111015Wang, X., Quan, C., Liu, X., Wang, Y., Bai, X., Li, Y., Liu, X., 2025. Quantitative Lipido"
+  },
+  {
+    "editId": 128,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "Beans",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Wang et al., 2025X.WangC.QuanX.LiuY.WangX.BaiY.LiX.LiuQuantitative lipidomics reveals the effects of roasting degree on arabica coffee beans lipid profilesFood Control169202511101510.1016/j.foodcont.2024.111015Wang, X., Quan, C., Liu, X., Wang, Y., Bai, X., Li, Y., Liu, X., 2025. Quantitative Lipido"
+  },
+  {
+    "editId": 129,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Supplementary data"
+  },
+  {
+    "editId": 130,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Supplementary data"
+  },
+  {
+    "editId": 131,
+    "editType": "Formatted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "45",
+    "status": "FAIL",
+    "reason": "Formatting missing",
+    "matchedXmlSnippet": "Sample extracts were analyzed using a UPLC-ESI-MS/MS system (UPLC: ExionLC AD; MS: QTRAP® 6500+, MetWare Biotechnology Co., Ltd, Wuhan, China). The UPLC system featured a Thermo Accucore™ C30 column (2.6 μm, 2.1 mm × 100 mm), with a 2 μL injection volume and a column temperature of 45 °C, operating "
+  },
+  {
+    "editId": 132,
+    "editType": "Deleted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "45",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Sample extracts were analyzed using a UPLC-ESI-MS/MS system (UPLC: ExionLC AD; MS: QTRAP® 6500+, MetWare Biotechnology Co., Ltd, Wuhan, China). The UPLC system featured a Thermo Accucore™ C30 column (2.6 μm, 2.1 mm × 100 mm), with a 2 μL injection volume and a column temperature of 45 °C, operating "
+  },
+  {
+    "editId": 133,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "67",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 134,
+    "editType": "Deleted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "23",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 135,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "75678997087erstTester"
+  },
+  {
+    "editId": 136,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "7",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "37 lipid biomarkers distinguish natural, washed, and honey processing methods."
+  },
+  {
+    "editId": 137,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "7",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "37 lipid biomarkers distinguish natural, washed, and honey processing methods."
+  },
+  {
+    "editId": 138,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "567",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 139,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "567",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 140,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "89",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Although extensive studies have explored the effects of different processing methods on the chemical composition and flavor characteristics of coffee (Cortés-Macías et al., 2022; Wan et al., 2024; Febrianto and Zhu, 2023), comprehensive information on changes in lipid molecules remains insufficient."
+  },
+  {
+    "editId": 141,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "89",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Although extensive studies have explored the effects of different processing methods on the chemical composition and flavor characteristics of coffee (Cortés-Macías et al., 2022; Wan et al., 2024; Febrianto and Zhu, 2023), comprehensive information on changes in lipid molecules remains insufficient."
+  },
+  {
+    "editId": 142,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "97",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The study was conducted during the 2023/2024 harvest season at the Dehong Tropical Agriculture Research Institute in Yunnan, China, located at 97o86ʹ10ʺ E, 24o02ʹ57ʺ N, 796.4 meast above sea level. Coffee trees from the Sarchimor series of C. arabica L., planted in 2017 with a density of 2000 trees/"
+  },
+  {
+    "editId": 143,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "97",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The study was conducted during the 2023/2024 harvest season at the Dehong Tropical Agriculture Research Institute in Yunnan, China, located at 97o86ʹ10ʺ E, 24o02ʹ57ʺ N, 796.4 meast above sea level. Coffee trees from the Sarchimor series of C. arabica L., planted in 2017 with a density of 2000 trees/"
+  },
+  {
+    "editId": 144,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "087"
+  },
+  {
+    "editId": 145,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "087"
+  },
+  {
+    "editId": 146,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "erst",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomics, a specialized branch of metabolomics, has emerged as a valuable tool in food science for exploring the biochemical basis of flavor, quality differentiation, and product traceability. Recent studies have applied lipidomic profiling to various food systems-including meat, grains, and ferme"
+  },
+  {
+    "editId": 147,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "erst",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomics, a specialized branch of metabolomics, has emerged as a valuable tool in food science for exploring the biochemical basis of flavor, quality differentiation, and product traceability. Recent studies have applied lipidomic profiling to various food systems-including meat, grains, and ferme"
+  },
+  {
+    "editId": 148,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "Tester",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "During the harvest period, fully ripe red coffee cherries were picked. In the manual selection process, unripe green cherries, overripe black cherries, and foreign matter were removed, and floating cherries were separated by flotation. Next, approximately 500 g of cherries were taken; the peels were"
+  },
+  {
+    "editId": 149,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "Tester",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "During the harvest period, fully ripe red coffee cherries were picked. In the manual selection process, unripe green cherries, overripe black cherries, and foreign matter were removed, and floating cherries were separated by flotation. Next, approximately 500 g of cherries were taken; the peels were"
+  },
+  {
+    "editId": 150,
+    "editType": "Inserted",
+    "uiSemantic": "table",
+    "checkedText": "9",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 151,
+    "editType": "Inserted",
+    "uiSemantic": "tr",
+    "checkedText": "9",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 152,
+    "editType": "Inserted",
+    "uiSemantic": "contentWrapper",
+    "checkedText": "9",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 153,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "New legend"
+  },
+  {
+    "editId": 154,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Functionalites"
+  },
+  {
+    "editId": 155,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Functionalites"
+  },
+  {
+    "editId": 156,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Acetonitrile (ACN), methanol (MeOH), isopropyl alcohol (IPA), dichloromethane (CH"
+  },
+  {
+    "editId": 157,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "2",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 158,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Cl"
+  },
+  {
+    "editId": 159,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "2",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 160,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "), and methyl tert-butyl ether (MTBE) were sourced from Merck (Darmstadt, Germany). Formic acid (FA) and ammonium formate (AmFA) were acquired from Sigma-Aldrich (St. Louis, MO, USA). Lipid standards ("
+  },
+  {
+    "editId": 161,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Table S1"
+  },
+  {
+    "editId": 162,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": ") were obtained from Sigma-Aldrich (Merck KGaA, Darmstadt, Germany) and Avanti Polar Lipids (Alabaster, AL, USA)."
+  },
+  {
+    "editId": 163,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "ipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ba",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "ipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ba"
+  },
+  {
+    "editId": 164,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "second",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 165,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "(",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 166,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Y, 1975",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ball at 30 Hz for 20 s using a mixer (Retsch, MM400, Germany(Y, 1975)). Then, 1 ml of lipid extract (MTBE:MeOH = 3:1, v/v), containing t"
+  },
+  {
+    "editId": 167,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": ")",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 168,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Table S1"
+  },
+  {
+    "editId": 169,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "New checking",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ball at 30 Hz for 20 s using a mixer (Retsch, MM400, Germany(Y, 1975)). Then, 1 ml of lipid extract (MTBE:MeOH = 3:1, v/v), containing t"
+  },
+  {
+    "editId": 170,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": ")",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 171,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "min",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 172,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "minutes"
+  },
+  {
+    "editId": 173,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "1 min",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ball at 30 Hz for 20 s using a mixer (Retsch, MM400, Germany(Y, 1975)). Then, 1 ml of lipid extract (MTBE:MeOH = 3:1, v/v), containing t"
+  },
+  {
+    "editId": 174,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "one minute"
+  },
+  {
+    "editId": 175,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "min",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 176,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "minutes"
+  },
+  {
+    "editId": 177,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "×",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The study was conducted during the 2023/2024 harvest season at the Dehong Tropical Agriculture Research Institute in Yunnan, China, located at 97o86ʹ10ʺ E, 24o02ʹ57ʺ N, 796.4 meast above sea level. Coffee trees from the Sarchimor series of C. arabica L., planted in 2017 with a density of 2000 trees/"
+  },
+  {
+    "editId": 178,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "g",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 179,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "×g",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ball at 30 Hz for 20 s using a mixer (Retsch, MM400, Germany(Y, 1975)). Then, 1 ml of lipid extract (MTBE:MeOH = 3:1, v/v), containing t"
+  },
+  {
+    "editId": 180,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "min",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 181,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "minutes"
+  },
+  {
+    "editId": 182,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "min",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 183,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "minutes"
+  },
+  {
+    "editId": 184,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "×",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The study was conducted during the 2023/2024 harvest season at the Dehong Tropical Agriculture Research Institute in Yunnan, China, located at 97o86ʹ10ʺ E, 24o02ʹ57ʺ N, 796.4 meast above sea level. Coffee trees from the Sarchimor series of C. arabica L., planted in 2017 with a density of 2000 trees/"
+  },
+  {
+    "editId": 185,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "g",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomic profiling provides insights on Arabica coffee flavorOperation system diversity in different postharvest processing methods"
+  },
+  {
+    "editId": 186,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "×g",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ball at 30 Hz for 20 s using a mixer (Retsch, MM400, Germany(Y, 1975)). Then, 1 ml of lipid extract (MTBE:MeOH = 3:1, v/v), containing t"
+  },
+  {
+    "editId": 187,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "min",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 188,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "minutes"
+  },
+  {
+    "editId": 189,
+    "editType": "Deleted",
+    "uiSemantic": "para-container",
+    "checkedText": "C(nmol/g)=0.001×R×c×F×Vm",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "For lipid quantification, QQQ MS analysis in MRM mode was employed. Chromatographic peaks for each substance were corrected for accuracy before integrating peak areas. Quantitative analysis used the internal standard method, with lipid concentration (C) calculated as follows:C(nmol/g)=0.001×R×c×F×Vm"
+  },
+  {
+    "editId": 190,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "C(mol/g)=0.001×R×c×F×Vm"
+  },
+  {
+    "editId": 191,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Checked the link",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Duncan's test of Analysis of Variance (ANOVA) was performed using SPSS 27.0 (IBM Corp, Armonk, USA), with statistical significance set at p < 0.05. Chord plots were generated using Origin 2022, while heatmaps and volcano plots were created with R version 3.5.1. Unsupervised principal component analy"
+  },
+  {
+    "editId": 192,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "(",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 193,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Magalhães Júnior et al., 2021",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Next, we visualized the changes in lipid content before and after processing, as well as among different processing methods, using heat maps. Fig. 2B illustrates that all processing methods lead to significant reductions in FA and PR content. Coffee seeds are unorthodox seeds, and their germination "
+  },
+  {
+    "editId": 194,
+    "editType": "Updated",
+    "uiSemantic": "paragraph",
+    "checkedText": "Gokul 2009",
+    "status": "FAIL",
+    "reason": "Unhandled edit type",
+    "matchedXmlSnippet": null
+  },
+  {
+    "editId": 195,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": ")",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 196,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "nd is a key factor behind the sensory differences observed with different processing methods. Consequently, in-depth research on these metabolic processes and their effects on lipid composition will enhance our understanding of coffee flavor characteristics and provide a basis for optimizing processing methods."
+  },
+  {
+    "editId": 197,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Fig. 1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The lipid composition of coffee samples, processed by various primary methods, was analyzed using HPLC-ESI-MS/MS (MRM) technology to monitor lipid impacts. We assessed the repeatability of quality control (QC) samples to confirm the accuracy of the lipidomic analysis. The overlap of Total Ion Curren"
+  },
+  {
+    "editId": 198,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Fig. 2",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Although extensive studies have explored the effects of different processing methods on the chemical composition and flavor characteristics of coffee (Cortés-Macías et al., 2022; Wan et al., 2024; Febrianto and Zhu, 2023), comprehensive information on changes in lipid molecules remains insufficient."
+  },
+  {
+    "editId": 199,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Table 1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "During the harvest period, fully ripe red coffee cherries were picked. In the manual selection process, unripe green cherries, overripe black cherries, and foreign matter were removed, and floating cherries were separated by flotation. Next, approximately 500 g of cherries were taken; the peels were"
+  },
+  {
+    "editId": 200,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Fig. 1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The lipid composition of coffee samples, processed by various primary methods, was analyzed using HPLC-ESI-MS/MS (MRM) technology to monitor lipid impacts. We assessed the repeatability of quality control (QC) samples to confirm the accuracy of the lipidomic analysis. The overlap of Total Ion Curren"
+  },
+  {
+    "editId": 201,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Fig. 1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The lipid composition of coffee samples, processed by various primary methods, was analyzed using HPLC-ESI-MS/MS (MRM) technology to monitor lipid impacts. We assessed the repeatability of quality control (QC) samples to confirm the accuracy of the lipidomic analysis. The overlap of Total Ion Curren"
+  },
+  {
+    "editId": 202,
+    "editType": "Inserted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Fig. 2",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Although extensive studies have explored the effects of different processing methods on the chemical composition and flavor characteristics of coffee (Cortés-Macías et al., 2022; Wan et al., 2024; Febrianto and Zhu, 2023), comprehensive information on changes in lipid molecules remains insufficient."
+  },
+  {
+    "editId": 203,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Wu et al., 2023"
+  },
+  {
+    "editId": 204,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Fig. 3",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "PCA is a method that reduces high-dimensionaFigs. 1 and 2l data to lower dimensions through linear transformation, aiming to retain maximum variance and preserve the characteristic information of the original data (Lever et al., 2017). In this study, PCA was applied to analyze lipidomics data, revea"
+  },
+  {
+    "editId": 205,
+    "editType": "Formatted",
+    "uiSemantic": "underline",
+    "checkedText": "abolic patterns of lipids. These factors together result in differences in glycerophospholipid metabolism across various pr",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "To further explore lipid transformation in different coffee processing methods, we annotated the KEGG pathways of specific glycerophospholipid metabolism in detail. In natural processing, the main components involved in glycerophospholipid metabolism include LPC (C04230), LPE (C04438), PA (C01194), "
+  },
+  {
+    "editId": 206,
+    "editType": "Formatted",
+    "uiSemantic": "cross-out",
+    "checkedText": "ght the origin characteristics of coffee bean",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "Coffee processing is a complex and delicate process, with different methods yielding distinct flavor characteristics (Freitas et al., 2024). Selecting the appropriate processing method can effectively highlight the origin characteristics of coffee beans and their flavor potential. Following the eval"
+  },
+  {
+    "editId": 207,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Specialty Coffee Association (2018)",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Coffee processing is a complex and delicate process, with different methods yielding distinct flavor characteristics (Freitas et al., 2024). Selecting the appropriate processing method can effectively highlight the origin characteristics of coffee beans and their flavor potential. Following the eval"
+  },
+  {
+    "editId": 208,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": ",",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "37 lipid biomarkers distinguish natural, washed, and honey processing methods."
+  },
+  {
+    "editId": 209,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Specialty Coffee Association, 2018",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Green coffee samples (200 g) were medium roasted according to the Specialty Coffee Association protocol (Specialty Coffee Association, 2018). A panel of three trained tasters with Q-Grader Coffee Certificates evaluated the samples. According to SCA protocol, participants rated 10 sensory attributes "
+  },
+  {
+    "editId": 210,
+    "editType": "Deleted",
+    "uiSemantic": "paragraph",
+    "checkedText": "Specialty Coffee Association, 2018",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Green coffee samples (200 g) were medium roasted according to the Specialty Coffee Association protocol (Specialty Coffee Association, 2018). A panel of three trained tasters with Q-Grader Coffee Certificates evaluated the samples. According to SCA protocol, participants rated 10 sensory attributes "
+  },
+  {
+    "editId": 211,
+    "editType": "Updated",
+    "uiSemantic": "paragraph",
+    "checkedText": "Maheshwari, 2026",
+    "status": "FAIL",
+    "reason": "Unhandled edit type",
+    "matchedXmlSnippet": null
+  },
+  {
+    "editId": 212,
+    "editType": "Formatted",
+    "uiSemantic": "monospace",
+    "checkedText": "Among the three processing methods, honey processing",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "Coffee processing is a complex and delicate process, with different methods yielding distinct flavor characteristics (Freitas et al., 2024). Selecting the appropriate processing method can effectively highlight the origin characteristics of coffee beans and their flavor potential. Following the eval"
+  },
+  {
+    "editId": 213,
+    "editType": "Formatted",
+    "uiSemantic": "smallcaps",
+    "checkedText": "te between the honey and natural proce",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "Coffee processing is a complex and delicate process, with different methods yielding distinct flavor characteristics (Freitas et al., 2024). Selecting the appropriate processing method can effectively highlight the origin characteristics of coffee beans and their flavor potential. Following the eval"
+  },
+  {
+    "editId": 214,
+    "editType": "Formatted",
+    "uiSemantic": "sansserif",
+    "checkedText": "but no significant differences were noted",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "Coffee processing is a complex and delicate process, with different methods yielding distinct flavor characteristics (Freitas et al., 2024). Selecting the appropriate processing method can effectively highlight the origin characteristics of coffee beans and their flavor potential. Following the eval"
+  },
+  {
+    "editId": 215,
+    "editType": "Formatted",
+    "uiSemantic": "paragraph",
+    "checkedText": "nvestigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample and the green beans processed by the three method",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 216,
+    "editType": "Formatted",
+    "uiSemantic": "paragraph",
+    "checkedText": "control sample (unprocessed), we identified 130, 131, and 132 significantly different lipids in the dry, wet, and semi-dry methods, respectively, with 114 lipids found in common across these groups. Additionally, we id",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 217,
+    "editType": "Formatted",
+    "uiSemantic": "paragraph",
+    "checkedText": "composition during postharvest processing reflect underlying metabolic shifts that are associated with flavor variation. However, we do not imply a direct causal relationship between specific lipids and sensory outcomes",
+    "status": "PASS",
+    "reason": "Formatting preserved",
+    "matchedXmlSnippet": "In summary, we systematically investigated the effects of three processing methods (natural, washed, and honey) on the lipids of green coffee beans. Through qualitative and quantitative analysis of lipid composition, we identified a total of 510 lipids across 27 subclasses in both the control sample"
+  },
+  {
+    "editId": 218,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Yunnan International Joint Laboratory for Coffee Research"
+  },
+  {
+    "editId": 219,
+    "editType": "Inserted",
+    "uiSemantic": "article-ack-funder-name",
+    "checkedText": "TNQ technologies",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 220,
+    "editType": "Inserted",
+    "uiSemantic": "article-ack-para",
+    "checkedText": "Gokulraj organistion",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 221,
+    "editType": "Inserted",
+    "uiSemantic": "article-ack-funder-name",
+    "checkedText": "Gokulraj organistion",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 222,
+    "editType": "Inserted",
+    "uiSemantic": "article-ack-para",
+    "checkedText": "45678",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 223,
+    "editType": "Inserted",
+    "uiSemantic": "article-ack-funder-number",
+    "checkedText": "45678",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 224,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Wang et al., 2021Y.B.WangX.Y.WangG.L.HuD.F.HongX.H.BaiT.Y.GuoH.ZhouJ.H.LiM.H.QiuChemical ingredients characterization basing on 1H NMR and SHS-GC/MS in twelve cultivars of Coffea arabica roasted beansFood Res. Int.147202111054410.1016/j.foodres.2021.110544"
+  },
+  {
+    "editId": 225,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Wu et al., 2023Q.H.WuQ.YanL.JiangC.P.ChenX.L.HuangX.L.ZhuT.ZhouJ.ChenJ.YanF.Y.WenJ.PeiMetabolomics analysis reveals metabolite changes during freeze-drying and oven-drying of Angelica dahuricaSci. Rep.1312023602210.1038/s41598-023-32402-0"
+  },
+  {
+    "editId": 226,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Y.M."
+  },
+  {
+    "editId": 227,
+    "editType": "Deleted",
+    "uiSemantic": "ref-firstname",
+    "checkedText": "X.Q.",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Li et al., 2020M.H.LiW.X.LiJ.R.WuY.ZhengJ.H.ShaoQ.L.LiS.M.KangZ.H.ZhangX.Q.YueM.YangQuantitative lipidomics reveals alterations in donkey milk lipids according to lactationFood Chem.310202012586610.1016/j.foodchem.2019.125866Li, M. H., Li, W. X., Wu, J. R., Zheng, Y., Shao, J. H., Li, Q. L., Kang, S"
+  },
+  {
+    "editId": 228,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "G.R."
+  },
+  {
+    "editId": 229,
+    "editType": "Deleted",
+    "uiSemantic": "ref-lastname",
+    "checkedText": "Zhang",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Lipidomics, a specialized branch of metabolomics, has emerged as a valuable tool in food science for exploring the biochemical basis of flavor, quality differentiation, and product traceability. Recent studies have applied lipidomic profiling to various food systems-including meat, grains, and ferme"
+  },
+  {
+    "editId": 230,
+    "editType": "Inserted",
+    "uiSemantic": "ref-lastname",
+    "checkedText": "Gokulraj",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 231,
+    "editType": "Inserted",
+    "uiSemantic": "reference-author-info",
+    "checkedText": "New comment",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Zhu et al., 2023New commentComment1Comment3J.R.ZhuL.ZhouM.J.ZhaoF.WeiH.Y.FuE.MarchioniFood Res. Int.174202311350710.1016/j.foodres.2023.113507Zhu, J. R., Zhou, L., Zhao, M. J., Wei, F., Fu, H. Y., Marchioni, E., 2023. Revealing the dynamic changes of lipids in coffee beans during roasting based on U"
+  },
+  {
+    "editId": 232,
+    "editType": "Inserted",
+    "uiSemantic": "ref-comment1",
+    "checkedText": "New comment",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Zhu et al., 2023New commentComment1Comment3J.R.ZhuL.ZhouM.J.ZhaoF.WeiH.Y.FuE.MarchioniFood Res. Int.174202311350710.1016/j.foodres.2023.113507Zhu, J. R., Zhou, L., Zhao, M. J., Wei, F., Fu, H. Y., Marchioni, E., 2023. Revealing the dynamic changes of lipids in coffee beans during roasting based on U"
+  },
+  {
+    "editId": 233,
+    "editType": "Deleted",
+    "uiSemantic": "ref-article-title",
+    "checkedText": "Revealing the dynamic changes of lipids in coffee beans during roasting based on UHPLC-QE-HR-AM/MS/MS",
+    "status": "FAIL",
+    "reason": "Deleted text present",
+    "matchedXmlSnippet": "Zhu et al., 2023New commentComment1Comment3J.R.ZhuL.ZhouM.J.ZhaoF.WeiH.Y.FuE.MarchioniFood Res. Int.174202311350710.1016/j.foodres.2023.113507Zhu, J. R., Zhou, L., Zhao, M. J., Wei, F., Fu, H. Y., Marchioni, E., 2023. Revealing the dynamic changes of lipids in coffee beans during roasting based on U"
+  },
+  {
+    "editId": 234,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Edit article-type"
+  },
+  {
+    "editId": 235,
+    "editType": "Inserted",
+    "uiSemantic": "reference-title-info",
+    "checkedText": "Comment1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Zhu et al., 2023New commentComment1Comment3J.R.ZhuL.ZhouM.J.ZhaoF.WeiH.Y.FuE.MarchioniFood Res. Int.174202311350710.1016/j.foodres.2023.113507Zhu, J. R., Zhou, L., Zhao, M. J., Wei, F., Fu, H. Y., Marchioni, E., 2023. Revealing the dynamic changes of lipids in coffee beans during roasting based on U"
+  },
+  {
+    "editId": 236,
+    "editType": "Inserted",
+    "uiSemantic": "ref-comment2",
+    "checkedText": "Comment1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Zhu et al., 2023New commentComment1Comment3J.R.ZhuL.ZhouM.J.ZhaoF.WeiH.Y.FuE.MarchioniFood Res. Int.174202311350710.1016/j.foodres.2023.113507Zhu, J. R., Zhou, L., Zhao, M. J., Wei, F., Fu, H. Y., Marchioni, E., 2023. Revealing the dynamic changes of lipids in coffee beans during roasting based on U"
+  },
+  {
+    "editId": 237,
+    "editType": "Inserted",
+    "uiSemantic": "reference-misc-info",
+    "checkedText": "Comment3",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Zhu et al., 2023New commentComment1Comment3J.R.ZhuL.ZhouM.J.ZhaoF.WeiH.Y.FuE.MarchioniFood Res. Int.174202311350710.1016/j.foodres.2023.113507Zhu, J. R., Zhou, L., Zhao, M. J., Wei, F., Fu, H. Y., Marchioni, E., 2023. Revealing the dynamic changes of lipids in coffee beans during roasting based on U"
+  },
+  {
+    "editId": 238,
+    "editType": "Inserted",
+    "uiSemantic": "ref-comment3",
+    "checkedText": "Comment3",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Zhu et al., 2023New commentComment1Comment3J.R.ZhuL.ZhouM.J.ZhaoF.WeiH.Y.FuE.MarchioniFood Res. Int.174202311350710.1016/j.foodres.2023.113507Zhu, J. R., Zhou, L., Zhao, M. J., Wei, F., Fu, H. Y., Marchioni, E., 2023. Revealing the dynamic changes of lipids in coffee beans during roasting based on U"
+  },
+  {
+    "editId": 239,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Gokul 2009ImpressumMycoses244200920092510https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x58058010.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 240,
+    "editType": "Inserted",
+    "uiSemantic": "reference-container",
+    "checkedText": "Gokul 2009",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 241,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "ImpressumMycoses244200920092510https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x58058010.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 242,
+    "editType": "Inserted",
+    "uiSemantic": "reference",
+    "checkedText": "Impressum",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 243,
+    "editType": "Inserted",
+    "uiSemantic": "ref-article-title",
+    "checkedText": "Impressum",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 244,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Mycoses244200920092510https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x58058010.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 245,
+    "editType": "Inserted",
+    "uiSemantic": "ref-journal-title",
+    "checkedText": "Mycoses",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 246,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "2442009"
+  },
+  {
+    "editId": 247,
+    "editType": "Inserted",
+    "uiSemantic": "ref-accessed-day",
+    "checkedText": "24",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 248,
+    "editType": "Inserted",
+    "uiSemantic": "ref-accessed-month",
+    "checkedText": "4",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 249,
+    "editType": "Inserted",
+    "uiSemantic": "ref-accessed-year",
+    "checkedText": "2009",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 250,
+    "editType": "Inserted",
+    "uiSemantic": "ref-year",
+    "checkedText": "2009",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 251,
+    "editType": "Inserted",
+    "uiSemantic": "ref-volume-nr",
+    "checkedText": "25",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipidomics, a specialized branch of metabolomics, has emerged as a valuable tool in food science for exploring the biochemical basis of flavor, quality differentiation, and product traceability. Recent studies have applied lipidomic profiling to various food systems-including meat, grains, and ferme"
+  },
+  {
+    "editId": 252,
+    "editType": "Inserted",
+    "uiSemantic": "ref-issue-nr",
+    "checkedText": "10",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 253,
+    "editType": "Inserted",
+    "uiSemantic": "ref-link",
+    "checkedText": "https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 254,
+    "editType": "Inserted",
+    "uiSemantic": "ref-first-page",
+    "checkedText": "580",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 255,
+    "editType": "Inserted",
+    "uiSemantic": "ref-last-page",
+    "checkedText": "580",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 256,
+    "editType": "Inserted",
+    "uiSemantic": "ref-doi",
+    "checkedText": "10.1111/j.1439-0507.1982.tb01925.x",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Gokul 2009ImpressumMycoses2510200958058010.1111/j.1439-0507.1982.tb01925.xhttps://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.xImpressum, Mycoses, 25, 10, 2009, 580, 580, 10.1111/j.1439-0507.1982.tb01925.x, https://onlinelibrary.wiley.com/doi/10.1111/j.1439-0507.1982.tb01925.x"
+  },
+  {
+    "editId": 257,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho197523988591"
+  },
+  {
+    "editId": 258,
+    "editType": "Inserted",
+    "uiSemantic": "reference-container",
+    "checkedText": "Y, 1975",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ball at 30 Hz for 20 s using a mixer (Retsch, MM400, Germany(Y, 1975)). Then, 1 ml of lipid extract (MTBE:MeOH = 3:1, v/v), containing t"
+  },
+  {
+    "editId": 259,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho197523988591"
+  },
+  {
+    "editId": 260,
+    "editType": "Inserted",
+    "uiSemantic": "reference",
+    "checkedText": "SuzukiY",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho239197588591Suzuki, Y, [Inborn error of glycolipid metabolism]., Horumon To Rinsho, 23, 9, 1975, 885, 91"
+  },
+  {
+    "editId": 261,
+    "editType": "Inserted",
+    "uiSemantic": "reference-author-info",
+    "checkedText": "SuzukiY",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho239197588591Suzuki, Y, [Inborn error of glycolipid metabolism]., Horumon To Rinsho, 23, 9, 1975, 885, 91"
+  },
+  {
+    "editId": 262,
+    "editType": "Inserted",
+    "uiSemantic": "ref-firstname",
+    "checkedText": "Suzuki",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho239197588591Suzuki, Y, [Inborn error of glycolipid metabolism]., Horumon To Rinsho, 23, 9, 1975, 885, 91"
+  },
+  {
+    "editId": 263,
+    "editType": "Inserted",
+    "uiSemantic": "ref-lastname",
+    "checkedText": "Y",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "The study was conducted during the 2023/2024 harvest season at the Dehong Tropical Agriculture Research Institute in Yunnan, China, located at 97o86ʹ10ʺ E, 24o02ʹ57ʺ N, 796.4 meast above sea level. Coffee trees from the Sarchimor series of C. arabica L., planted in 2017 with a density of 2000 trees/"
+  },
+  {
+    "editId": 264,
+    "editType": "Inserted",
+    "uiSemantic": "reference",
+    "checkedText": "[Inborn error of glycolipid metabolism].",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho239197588591Suzuki, Y, [Inborn error of glycolipid metabolism]., Horumon To Rinsho, 23, 9, 1975, 885, 91"
+  },
+  {
+    "editId": 265,
+    "editType": "Inserted",
+    "uiSemantic": "ref-article-title",
+    "checkedText": "[Inborn error of glycolipid metabolism].",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho239197588591Suzuki, Y, [Inborn error of glycolipid metabolism]., Horumon To Rinsho, 23, 9, 1975, 885, 91"
+  },
+  {
+    "editId": 266,
+    "status": "FAIL",
+    "reason": "No XML container found",
+    "checkedText": "Horumon To Rinsho197523988591"
+  },
+  {
+    "editId": 267,
+    "editType": "Inserted",
+    "uiSemantic": "ref-journal-title",
+    "checkedText": "Horumon To Rinsho",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho239197588591Suzuki, Y, [Inborn error of glycolipid metabolism]., Horumon To Rinsho, 23, 9, 1975, 885, 91"
+  },
+  {
+    "editId": 268,
+    "editType": "Inserted",
+    "uiSemantic": "ref-year",
+    "checkedText": "1975",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Lipids were extracted using a MeOH and MTBE solvent system. A sample of 20 mg was ground and placed in a 2 ml centrifuge tube. It was homogenized with a 4 mm steel ball at 30 Hz for 20 s using a mixer (Retsch, MM400, Germany(Y, 1975)). Then, 1 ml of lipid extract (MTBE:MeOH = 3:1, v/v), containing t"
+  },
+  {
+    "editId": 269,
+    "editType": "Inserted",
+    "uiSemantic": "ref-volume-nr",
+    "checkedText": "23",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 270,
+    "editType": "Inserted",
+    "uiSemantic": "ref-issue-nr",
+    "checkedText": "9",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 271,
+    "editType": "Inserted",
+    "uiSemantic": "ref-first-page",
+    "checkedText": "885",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Y, 1975SuzukiY[Inborn error of glycolipid metabolism].Horumon To Rinsho239197588591Suzuki, Y, [Inborn error of glycolipid metabolism]., Horumon To Rinsho, 23, 9, 1975, 885, 91"
+  },
+  {
+    "editId": 272,
+    "editType": "Inserted",
+    "uiSemantic": "ref-last-page",
+    "checkedText": "91",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Aurum et al., 2022F.S.AurumT.ImaizumiM.ThammawongD.SuhandyD.PraseptianggaM.TsutaM.NagataK.NakanoLipidomic profiling of Indonesian coffee to determine its geographical origin by LC-MS/MSEur. Food Res. Technol.2481220222887289910.1007/s00217-022-04098-5Aurum, F. S., Imaizumi, T., Thammawong, M., Suhan"
+  },
+  {
+    "editId": 273,
+    "editType": "Inserted",
+    "uiSemantic": "article-bibliography",
+    "checkedText": "Maheshwari, 2026Grestedrested5681238965",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 274,
+    "editType": "Inserted",
+    "uiSemantic": "reference-container",
+    "checkedText": "Maheshwari, 2026",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 275,
+    "editType": "Inserted",
+    "uiSemantic": "reference-container",
+    "checkedText": "Grestedrested5681238965",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 276,
+    "editType": "Inserted",
+    "uiSemantic": "reference",
+    "checkedText": "Grested",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 277,
+    "editType": "Inserted",
+    "uiSemantic": "reference-author-info",
+    "checkedText": "Grested",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 278,
+    "editType": "Inserted",
+    "uiSemantic": "ref-author",
+    "checkedText": "G",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Graphical abstract"
+  },
+  {
+    "editId": 279,
+    "editType": "Inserted",
+    "uiSemantic": "ref-firstname",
+    "checkedText": "G",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Graphical abstract"
+  },
+  {
+    "editId": 280,
+    "editType": "Inserted",
+    "uiSemantic": "ref-author",
+    "checkedText": "rested",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 281,
+    "editType": "Inserted",
+    "uiSemantic": "ref-lastname",
+    "checkedText": "rested",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 282,
+    "editType": "Inserted",
+    "uiSemantic": "reference",
+    "checkedText": "rested",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 283,
+    "editType": "Inserted",
+    "uiSemantic": "reference-title-info",
+    "checkedText": "rested",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 284,
+    "editType": "Inserted",
+    "uiSemantic": "ref-article-title",
+    "checkedText": "rested",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 285,
+    "editType": "Inserted",
+    "uiSemantic": "reference",
+    "checkedText": "5681238965",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 286,
+    "editType": "Inserted",
+    "uiSemantic": "reference-misc-info",
+    "checkedText": "56",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 287,
+    "editType": "Inserted",
+    "uiSemantic": "ref-volume-nr",
+    "checkedText": "56",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "This study was supported financially by the TNQ technologies (202403AP140038), Yunnan Province Innovative Talent Project (No. 202405AD350051), Yunnan Fundamental Research Projects (NO. 202301AS07Gokulraj organistion003045678)."
+  },
+  {
+    "editId": 288,
+    "editType": "Inserted",
+    "uiSemantic": "reference-misc-info",
+    "checkedText": "8",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 289,
+    "editType": "Inserted",
+    "uiSemantic": "ref-issue-nr",
+    "checkedText": "8",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 290,
+    "editType": "Inserted",
+    "uiSemantic": "reference-misc-info",
+    "checkedText": "123",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Hameed et al., 2018A.HameedS.A.HussainM.U.IjazS.UllahI.PashaH.A.R.SuleriaFarm to consumer: factors affecting the organoleptic characteristics of coffee. II: postharvest processing factorsCompr. Rev. Food Sci. F.17520181184123710.1111/1541-4337.12365Hameed, A., Hussain, S. A., Ijaz, M. U., Ullah, S.,"
+  },
+  {
+    "editId": 291,
+    "editType": "Inserted",
+    "uiSemantic": "ref-first-page",
+    "checkedText": "123",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Hameed et al., 2018A.HameedS.A.HussainM.U.IjazS.UllahI.PashaH.A.R.SuleriaFarm to consumer: factors affecting the organoleptic characteristics of coffee. II: postharvest processing factorsCompr. Rev. Food Sci. F.17520181184123710.1111/1541-4337.12365Hameed, A., Hussain, S. A., Ijaz, M. U., Ullah, S.,"
+  },
+  {
+    "editId": 292,
+    "editType": "Inserted",
+    "uiSemantic": "reference-misc-info",
+    "checkedText": "8965",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 293,
+    "editType": "Inserted",
+    "uiSemantic": "ref-last-page",
+    "checkedText": "8965",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Maheshwari, 2026Grestedrested5681238965G, rested, rested, 56, 8, 123, 8965"
+  },
+  {
+    "editId": 294,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnotes",
+    "checkedText": "1New footnote system",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 295,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote",
+    "checkedText": "1",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 296,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote",
+    "checkedText": "New footnote system",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 297,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote-para",
+    "checkedText": "New footnote system",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 298,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnotes",
+    "checkedText": "2Second footnote data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 299,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote",
+    "checkedText": "2",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 300,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote",
+    "checkedText": "Second footnote data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 301,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote-para",
+    "checkedText": "Second footnote data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "In recent years, the coffee market has expanded rapidly, with global coffee consumption growing steadily at an annual rate of 3.50 % (). The popularity of coffee is largely due to its complex, pleasant flavor and the stimulating effect of caffeine (Wang et al., 2022). Driven by the “Third wave of co"
+  },
+  {
+    "editId": 302,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnotes",
+    "checkedText": "3New mc footnote data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 303,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote",
+    "checkedText": "3",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "37 lipid biomarkers distinguish natural, washed, and honey processing methods."
+  },
+  {
+    "editId": 304,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote",
+    "checkedText": "New mc footnote data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  },
+  {
+    "editId": 305,
+    "editType": "Inserted",
+    "uiSemantic": "article-text-footnote-para",
+    "checkedText": "New mc footnote data",
+    "status": "PASS",
+    "reason": "Inserted text",
+    "matchedXmlSnippet": "Coffee beans, harvested wrapped inside cherries, undergo processing that aims to remove the pectin-rich pulp either before or after drying, resulting in green coffee beans with a moisture content of 10–12 % (Zhai et al., 2024). Common processing methods include natural/dry processing, washed/wet pro"
+  }
+]
